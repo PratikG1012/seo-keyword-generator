@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Node.js (if applicable later)
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Miscellaneous images / artifacts (optional, remove if you want to keep them in git)
+*.png
+*.jpg

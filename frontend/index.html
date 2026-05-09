@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro SEO Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Pro SEO<br><span class="highlight">Dashboard</span></h1>
+            <p>Deep Dive Alphabet Soup & Intent Classification</p>
+        </header>
+
+        <section class="top-grid">
+            <div class="main-panel">
+                <section class="input-section">
+                    <div class="input-group">
+                        <input type="text" id="keywordInput" placeholder="Enter keyword or website URL (e.g., https://nike.com)..." autocomplete="off">
+                        <button id="generateBtn" onclick="generateKeywords()">Deep Dive</button>
+                    </div>
+                    <div class="error-message" id="errorMessage"></div>
+                </section>
+            </div>
+
+            <aside class="sidebar-menu">
+                <h2>SEO Guide</h2>
+                <div class="accordion">
+                    <details>
+                        <summary>How Does SEO Work?</summary>
+                        <p>SEO works by aligning your website with what search engines and their users are looking for. And how they look for it. Google uses website crawlers to explore the web. As part of your SEO strategy, ensure that these crawlers can access your content properly.</p>
+                    </details>
+                    <details>
+                        <summary>How to choose SEO keywords</summary>
+                        <p>Pick keywords that are relevant to your content, have enough search volume, and match the user’s intent. Balance easier opportunities with more competitive terms to build steady growth.</p>
+                    </details>
+                    <details>
+                        <summary>How Long Does It Take to Rank on Google? </summary>
+                        <p>When launching a new website, it can take up to a year for Google to determine where you should rank. In this time, you’re likely to experience strong ranking fluctuations. The time it takes to rank high for a given query depends on the amount of resources you allocate and the level of competition.</p>
+                    </details>
+                </div>
+            </aside>
+        </section>
+
+        <section class="results-section">
+            <div class="toolbar" id="toolbar" style="display: none;">
+                <div class="stats"><span id="kwCount">0</span> keywords found</div>
+                <div class="actions">
+                    <button class="btn-outline" onclick="copyKeywords()">📋 Copy All</button>
+                    <button class="btn-outline" onclick="exportCSV()">⬇️ Export CSV</button>
+                    <button class="btn-outline" onclick="exportEmail()">📧 Export to Email</button>
+                </div>
+            </div>
+
+            <div class="loader" id="loader">
+                <div class="spinner"></div>
+                <p>Running deep dive alphabet soup...</p>
+            </div>
+            
+            <div id="resultsContainer">
+                <!-- Groups will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
